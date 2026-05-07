@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Typing Fun Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🎮 START SCREEN -->
+<div id="startScreen">
+    <button id="aboutBtn" onclick="openAbout()">
+    About Us 
+</button>
+
+    <h1 class="title">🎮 Typing Fun Game 🎈</h1>
+    <p class="subtitle">Press correct letters before they fall! 🎯</p>
+
+    <button class="startBtn" onclick="startGame()">Start 🚀</button>
+</div>
+   
+
+<!--  ABOUT SCREEN -->
+<div id="aboutScreen">
+
+    <h1 class="title">About Us ✨</h1>
+
+    <div class="about-section">
+
+        <!-- 👨‍💻 CREATED BY -->
+        <div class="person">
+            <img src="student.jpg">
+
+            <p>👨‍💻Created By</p>
+
+            <a href="https://www.linkedin.com/in/pranjal-mehta-p100107?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="name"
+               target="_blank"
+               class="name">
+               Pranjal Mehta
+            </a>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- 👨‍🏫 GUIDED BY -->
+        <div class="person">
+            <img src="teacher.jpg">
+
+           <p>👨‍🏫 Guided By</p>
+
+    <a href="https://www.linkedin.com/in/dr-abhishek-thakur-00123321?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" class="name">
+        Dr. Abhishek Thakur
+    </a>
+        </div>
+
+    </div>
+
+    <button class="startBtn" onclick="closeAbout()">
+        Back 🎮
+    </button>
+
+</div>
+
+
+<!-- 🎯 GAME SCREEN -->
+<div id="gameScreen">
+    <div id="score">Score: 0 ⭐ | Missed: 0 ❌</div>
+    <button id="stopBtn" onclick="stopGame()">⛔ Stop Game</button>
+</div>
+
+
+<!-- 🏁 END SCREEN -->
+<div id="endScreen">
+
+    <h1 class="title">🏁 Game Over 🎉</h1>
+
+    <p  id="finalScore"></p>
+    <p  id="highScore"></p>
+    <h2 class="message" id="message"></h2>
+
+    <button class="startBtn" onclick="restartGame()">Play Again 🔄</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
