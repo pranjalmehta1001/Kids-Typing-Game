@@ -4,11 +4,17 @@ A colorful and interactive typing game designed for kids and beginners to improv
 
 🌟 Features
 🎯 Falling letters typing gameplay
+
 🌈 Cute UI with animations and emojis
+
 ⭐ Score and missed counter system
+
 💥 Correct and wrong answer effects
+
 ☁️ Cloud and grass themed background
-🎉 Beautiful start, about, and end screens
+
+🎉 Beautiful start, about, and end screen
+
 🔗 LinkedIn integration in About Us section
 
 🛠️ Technologies Used
